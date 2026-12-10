@@ -6,9 +6,9 @@
 <title>Strata Tech — Web Design &amp; Software, Nairobi</title>
 <meta name="description" content="Strata Tech builds websites, e-commerce stores and custom software for businesses across Nairobi and East Africa.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@400;450;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;450;500;600&display=swap">
 <style>
-:root{--bg:#0A0A0A;--bg2:#111111;--bg3:#1A1A1A;--border:#242424;--border2:#2E2E2E;--fg:#F2F2F2;--fg2:#9A9A9A;--fg3:#555555;--accent:#38BDF8;--accent2:#7DD3FC;--accent-dim:rgba(56,189,248,0.08);--accent-bord:rgba(56,189,248,0.22);--green:#22C55E;--font-display:'Syne',sans-serif;--font-body:'Inter',sans-serif;color-scheme:dark;}
+:root{--bg:#0A0A0A;--bg2:#111111;--bg3:#1A1A1A;--border:#242424;--border2:#2E2E2E;--fg:#F2F2F2;--fg2:#9A9A9A;--fg3:#555555;--accent:#38BDF8;--accent2:#7DD3FC;--accent-dim:rgba(56,189,248,0.08);--accent-bord:rgba(56,189,248,0.22);--green:#22C55E;--font-display:'Space Grotesk',sans-serif;--font-body:'Inter',sans-serif;color-scheme:dark;}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
 html{scroll-behavior:smooth;}
 body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:16px;line-height:1.6;overflow-x:hidden;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));}
@@ -28,9 +28,15 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .hero{padding-block:100px 80px;position:relative;overflow:hidden;}
 .hero::before{content:'';position:absolute;top:-120px;right:-180px;width:650px;height:650px;background:radial-gradient(circle,rgba(56,189,248,.07) 0%,transparent 65%);pointer-events:none;}
 .hero-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);background:var(--accent-dim);border:1px solid var(--accent-bord);padding:6px 14px;border-radius:100px;margin-bottom:32px;}
-.hero h1{font-family:var(--font-display);font-size:clamp(34px,8vw,88px);font-weight:800;line-height:1.03;letter-spacing:-.035em;text-wrap:balance;margin-bottom:20px;max-width:900px;}
+.hero h1{font-family:var(--font-display);font-size:clamp(32px,7vw,76px);font-weight:800;line-height:1.03;letter-spacing:-.035em;text-wrap:balance;margin-bottom:20px;max-width:900px;}
 .hero h1 em{font-style:normal;color:var(--accent);}
 .hero-sub{font-size:clamp(15px,2vw,19px);color:var(--fg2);max-width:560px;margin-bottom:48px;line-height:1.72;}
+.hero-tag{font-family:var(--font-display);font-weight:600;font-size:15px;letter-spacing:.04em;color:var(--accent);margin:-28px 0 36px;}
+.secure{margin-top:40px;padding:24px 28px;background:var(--bg2);border:1px solid var(--border);border-radius:12px;}
+.secure h3{font-family:var(--font-display);font-size:17px;margin-bottom:12px;}
+.secure ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px 24px;font-size:14px;color:var(--fg2);}
+.secure li::before{content:"\2713\00a0";color:var(--accent);font-weight:700;}
+.secure p{font-size:13px;color:var(--fg3);margin-top:14px;}
 .hero-actions{display:flex;gap:14px;flex-wrap:wrap;align-items:center;}
 .btn-primary{background:var(--accent);color:#000;font-family:var(--font-body);font-size:15px;font-weight:700;padding:13px 28px;border-radius:8px;border:none;cursor:pointer;text-decoration:none;transition:background .15s,transform .1s;display:inline-block;}
 .btn-primary:hover{background:var(--accent2);transform:translateY(-1px);}
@@ -117,6 +123,7 @@ footer{border-top:1px solid var(--border);padding-block:40px;}
     <div class="hero-eyebrow">&#127758; Nairobi, Kenya &middot; Serving East Africa</div>
     <h1>We build websites &amp; software that <em>work for your business.</em></h1>
     <p class="hero-sub">From a clean landing page to a full e-commerce store or custom web app &mdash; Strata Tech delivers fast, modern digital products built to convert.</p>
+    <p class="hero-tag">Build. Integrate. Protect. Support.</p>
     <div class="hero-actions">
       <a href="#contact" class="btn-primary">Start a project</a>
       <a href="#services" class="btn-secondary">See what we do</a>
@@ -172,6 +179,16 @@ footer{border-top:1px solid var(--border);padding-block:40px;}
         <p class="service-desc">Monthly care plans: updates, security, backups, uptime monitoring and fast fixes when things go wrong. Focus on your business &mdash; we handle the tech.</p>
         <span class="service-tag">From KES 8k/month</span>
       </div>
+    </div>
+    <div class="secure">
+      <h3>Built secure, kept secure</h3>
+      <ul>
+        <li>Protected admin and staff logins</li>
+        <li>HTTPS and encrypted data</li>
+        <li>Regular backups and updates</li>
+        <li>Security checklist at handover</li>
+      </ul>
+      <p>Need a security review or incident response? We work with trusted specialists.</p>
     </div>
   </div>
 </section>
@@ -261,7 +278,7 @@ footer{border-top:1px solid var(--border);padding-block:40px;}
           <p style="font-size:15px;color:var(--fg2);line-height:1.72;">We work with clients across Kenya and East Africa remotely, and meet in person for clients in Nairobi. Response time: within a few hours on business days.</p>
         </div>
         <div class="info-item"><div class="info-label">WhatsApp</div><div class="info-val">+254 712 924 595 <button class="copy-btn" onclick="copyContact('0712924595',this)">Copy</button></div><div class="info-sub">Fastest way to reach us</div></div>
-        <div class="info-item"><div class="info-label">Email</div><div class="info-val">hello@stratatech.co.ke <button class="copy-btn" onclick="copyContact('hello@stratatech.co.ke',this)">Copy</button></div><div class="info-sub">For detailed briefs and quotes</div></div>
+        <div class="info-item"><div class="info-label">Email</div><div class="info-val">hello@stratatech.com.co <button class="copy-btn" onclick="copyContact('hello@stratatech.com.co',this)">Copy</button></div><div class="info-sub">For detailed briefs and quotes</div></div>
         <div class="info-card"><div class="info-card-label">&#9888;&#65039; New business?</div><div class="info-card-text">Not sure what you need or what budget is realistic? That's fine &mdash; just describe what you're trying to achieve. The discovery call is free, and we'll help you figure out the right approach.</div></div>
         <div class="info-card"><div class="info-card-label">&#128204; Existing site that needs work?</div><div class="info-card-text">Drop the URL in the notes field and tell us what's broken or what you want to improve. We can give you a quick assessment within 24 hours.</div></div>
       </div>
